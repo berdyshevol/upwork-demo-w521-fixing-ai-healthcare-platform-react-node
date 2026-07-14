@@ -1,0 +1,34 @@
+[
+  {
+    "id": "seed-1",
+    "symptoms": "Crushing chest pressure radiating to the left arm, sweating, short of breath for the last 20 minutes",
+    "urgencyLevel": "Emergency",
+    "category": "Cardiac / Respiratory",
+    "recommendation": "Possible cardiac event. Call your local emergency number (e.g. 911) or go to the nearest emergency department immediately.",
+    "createdAt": "2026-07-13T08:12:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "symptoms": "High fever of 39.4C for two days, worsening cough, and chest tightness when breathing",
+    "urgencyLevel": "High",
+    "category": "Respiratory infection",
+    "recommendation": "Seek same-day care with urgent care or your provider to rule out pneumonia; go to the ER if breathing worsens.",
+    "createdAt": "2026-07-13T14:45:00.000Z"
+  },
+  {
+    "id": "seed-3",
+    "symptoms": "Mild sore throat and runny nose since this morning, no fever, eating and drinking normally",
+    "urgencyLevel": "Low",
+    "category": "Self-care / Primary care",
+    "recommendation": "Likely a common cold. Rest, hydrate, and use OTC remedies; contact your provider if symptoms persist beyond a week.",
+    "createdAt": "2026-07-14T07:30:00.000Z"
+  },
+  {
+    "id": "seed-4",
+    "symptoms": "Persistent dull headache for three days, occasional dizziness, no vision changes or weakness",
+    "urgencyLevel": "Medium",
+    "category": "Neurological / General",
+    "recommendation": "Schedule a visit with your primary care provider within 24-48 hours; seek urgent care if you develop vision changes or numbness.",
+    "createdAt": "2026-07-14T09:05:00.000Z"
+  }
+]
