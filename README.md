@@ -1,5 +1,10 @@
 # AI Symptom Intake Triage Assistant
 
+## Live demo
+
+https://upwork-demo-w521-fixing-ai-healthca.vercel.app
+
+
 A live demo of a resilient, AI-integrated healthcare intake feature built with Next.js (App Router), TypeScript, Tailwind, and the Vercel AI SDK. It exists to prove one thing: that an AI feature can be shipped with real error-handling rigor — request timeout, retry-once, and graceful degradation — instead of crashing or blanking the screen when the model call fails.
 
 ## What it demonstrates
